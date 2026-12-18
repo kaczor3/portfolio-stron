@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piwonia — kwiaciarnia (projekt koncepcyjny)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#fbf6f1;color:#2f3a2f;font:17px/1.6 "Segoe UI",sans-serif}
+.w{max-width:1140px;margin:auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Palatino Linotype",Georgia,serif;font-weight:400}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;flex-wrap:wrap;gap:12px}
+.logo{font-size:32px;font-style:italic;color:#b4486a}
+nav a{color:inherit;text-decoration:none;margin-left:28px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:40px 0 80px}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.1;margin-bottom:22px}h1 em{color:#b4486a}
+.hero p{font-size:19px;margin-bottom:30px;max-width:440px}
+.btn{display:inline-block;background:#2f3a2f;color:#fbf6f1;padding:15px 34px;border-radius:40px;text-decoration:none}
+.art{border-radius:240px 240px 24px 24px;overflow:hidden;aspect-ratio:4/5}.art img,.sw img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:70px 0}h2{font-size:42px;margin-bottom:34px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px #2f3a2f12;text-align:center;padding-bottom:26px}
+.sw{height:300px;overflow:hidden;margin-bottom:20px;display:flex;align-items:center;justify-content:center}
+.band{background:#2f3a2f;color:#fbf6f1;text-align:center;border-radius:28px;padding:60px 24px}
+.band .btn{background:#fbf6f1;color:#2f3a2f;margin-top:24px}
+footer{text-align:center;padding:44px 0;font-size:14px;color:#6c766c}
+@media(max-width:800px){.hero,.grid{grid-template-columns:1fr}nav a{margin:0 16px 0 0}}
+</style></head><body><div class="w">
+<svg width="0" height="0" style="position:absolute"><defs><g id="f"><g fill="currentColor"><ellipse rx="17" ry="34" cy="-30"/><ellipse rx="17" ry="34" cy="-30" transform="rotate(60)"/><ellipse rx="17" ry="34" cy="-30" transform="rotate(120)"/><ellipse rx="17" ry="34" cy="-30" transform="rotate(180)"/><ellipse rx="17" ry="34" cy="-30" transform="rotate(240)"/><ellipse rx="17" ry="34" cy="-30" transform="rotate(300)"/></g><circle r="18" fill="#f4c35b"/></g></defs></svg>
+<nav><div class="logo">Piwonia</div><div><a href="#bukiety">Bukiety</a><a href="#dostawa">Dostawa</a><a href="#kontakt">Kontakt</a></div></nav>
+<div class="hero"><div><h1>Kwiaty, które mówią <em>za Ciebie</em></h1><p>Świeże bukiety układane na miejscu. Zamawiasz do południa, dowozimy tego samego dnia.</p><a class="btn" href="#bukiety">Wybierz bukiet</a></div>
+<div class="art"><img src="kwiaciarnia-1.jpg" alt="Bukiet różowych róż w kremowym papierze"></div></div>
+<section id="bukiety"><h2>Ulubione bukiety</h2><div class="grid">
+<div class="card"><div class="sw"><img src="kwiaciarnia-3.jpg" alt="Bukiet w kolorze brzoskwini w szklanym wazonie"></div><h3>Różowy poranek</h3>od 90 zł</div>
+<div class="card"><div class="sw"><img src="kwiaciarnia-2.jpg" alt="Różowe tulipany w słoiku"></div><h3>Biały ogród</h3>od 110 zł</div>
+<div class="card"><div class="sw"><img src="kwiaciarnia-4.jpg" alt="Kolorowy bukiet anemonów i jaskrów"></div><h3>Letni wieczór</h3>od 130 zł</div></div></section>
+<section id="dostawa"><div class="band"><h2>Dostawa tego samego dnia</h2><p>Zamówienia przyjęte do 12:00 dowozimy po południu na terenie miasta.</p><a class="btn" href="#kontakt">Zamów telefonicznie</a></div></section>
+<footer id="kontakt">ul. Przykładowa 3 · tel. 000 000 000 · pon.–sob. 9–18<br>Projekt koncepcyjny — firma, ceny i dane kontaktowe są fikcyjne.</footer>
+</div></body></html>
