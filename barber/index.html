@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brzytwa — barber shop (projekt koncepcyjny)</title>
+<style>
+:root{--bg:#141210;--ink:#f1e8d8;--acc:#c8873a;--mut:#a2988a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",sans-serif}
+.w{max-width:1140px;margin:auto;padding:0 24px}
+h1,h2,.logo{font-family:Georgia,serif;font-weight:400}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;flex-wrap:wrap;gap:12px}
+.logo{font-size:28px;letter-spacing:6px}
+nav a{color:var(--ink);text-decoration:none;margin-left:28px}
+.btn{display:inline-block;background:var(--acc);color:#141210;padding:14px 30px;text-decoration:none;font-weight:600;letter-spacing:1px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:60px 0 90px}
+h1{font-size:clamp(44px,7vw,86px);line-height:1.05;margin-bottom:24px}
+h1 em{color:var(--acc)}
+.hero p{color:var(--mut);max-width:440px;margin-bottom:34px;font-size:19px}
+.pole{justify-self:center;width:130px;height:420px;border-radius:70px;border:10px solid #3a332b;background:repeating-linear-gradient(-45deg,#b5432f 0 34px,#f1e8d8 34px 68px,#2f4f73 68px 102px,#f1e8d8 102px 136px);box-shadow:0 0 90px #c8873a44}
+section{padding:80px 0;border-top:1px solid #2e2924}
+h2{font-size:44px;margin-bottom:36px}
+.price{display:flex;align-items:baseline;gap:14px;padding:18px 0;font-size:21px}
+.price i{flex:1;border-bottom:2px dotted #4a433a}
+.price b{color:var(--acc)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#1d1a17;padding:30px}.card h3{color:var(--acc);margin-bottom:10px}
+.ph{justify-self:center;width:100%;max-width:380px;height:480px;object-fit:cover;border-radius:190px 190px 0 0;border:1px solid #3a332b;box-shadow:0 0 90px #c8873a33}
+.g2{grid-template-columns:1fr 1fr}.g2 img{width:100%;height:340px;object-fit:cover;display:block}
+footer{padding:36px 0;color:var(--mut);font-size:14px;border-top:1px solid #2e2924}
+@media(max-width:760px){.hero,.cols{grid-template-columns:1fr}.ph{height:360px}.g2{grid-template-columns:1fr}nav a{margin:0 16px 0 0}}
+</style></head><body><div class="w">
+<nav><div class="logo">BRZYTWA</div><div><a href="#cennik">Cennik</a><a href="#godziny">Godziny</a><a href="#kontakt">Kontakt</a></div></nav>
+<div class="hero"><div><h1>Strzyżenie, które <em>trzyma formę</em></h1><p>Męski barber shop w centrum miasta. Umawiasz się na godzinę i na tę godzinę siadasz w fotelu.</p><a class="btn" href="#kontakt">UMÓW WIZYTĘ</a></div><img class="ph" src="barber-2.jpg" alt="Barber trymuje brodę klientowi"></div>
+<section id="salon"><h2>Salon</h2><div class="cols g2"><img src="barber-1.jpg" alt="Wnętrze salonu z fotelami barberskimi"><img src="barber-4.jpg" alt="Maszynki, nożyczki i kosmetyki do brody"></div></section>
+<section id="cennik"><h2>Cennik</h2>
+<div class="price">Strzyżenie męskie<i></i><b>80 zł</b></div>
+<div class="price">Strzyżenie + broda<i></i><b>120 zł</b></div>
+<div class="price">Trymowanie brody<i></i><b>60 zł</b></div>
+<div class="price">Golenie brzytwą<i></i><b>70 zł</b></div>
+<div class="price">Strzyżenie dziecięce<i></i><b>60 zł</b></div></section>
+<section id="godziny"><h2>Kiedy jesteśmy</h2><div class="cols">
+<div class="card"><h3>Pon.–pt.</h3>10:00 – 19:00</div><div class="card"><h3>Sobota</h3>9:00 – 15:00</div><div class="card"><h3>Niedziela</h3>zamknięte</div></div></section>
+<section id="kontakt"><h2>Zarezerwuj fotel</h2><p>ul. Przykładowa 1 · tel. 000 000 000</p><br><a class="btn" href="tel:000000000">ZADZWOŃ</a></section>
+<footer>Projekt koncepcyjny — firma, ceny i dane kontaktowe są fikcyjne.</footer>
+</div></body></html>
